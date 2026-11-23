@@ -1,1 +1,2 @@
 # LEO-BOOT-CAMP
+DAY 1
